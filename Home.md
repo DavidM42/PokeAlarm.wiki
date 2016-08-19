@@ -7,12 +7,17 @@ We currently support the following services:
 * Slacker
 * Telegram. 
 * Twilio (SMS)
+* Twitter
 
-Pushbullet support will likely be discontinued after August 1st because of the change of services to premium. 
+**Note:** Pushbullet support will likely be discontinued after August 1st because of the change of services to premium. 
 
-If you are experience issues with the alarm or would like to see new features, please open a ticket here on github. 
+If you are experiencing issues with the alarm or would like to see new features, please open a ticket [here on github](https://github.com/kvangent/PokeAlarm/issues/new).
 
-If you are experiencing trouble with setup or other user difficulties, please see the reddit thread.
+If you are experiencing trouble with setup or other user difficulties, please visit the reddit thread [here](https://www.reddit.com/r/pokemongodev/comments/4wl5my/pokealarm_v21_external_alerts_from_your_favorite).
+
+##Execution
+
+`python runserver.py`
 
 ##Command Line Arguments
 
@@ -26,13 +31,13 @@ If you are experiencing trouble with setup or other user difficulties, please se
 
 '-d', '--debug', - Debug Mode, allows extra output to console  
 
-'-sl', '--skip_lured', - Do not alert for a lured Pokemon. 
+'-gf', '--geofence', -Specify a file of coordinates, limiting alerts to within this area
 
 ## Common Problems
 
 #### Unable to decode JSON object
 
-Make sure you aren't using notepad to edit the files (Notepad++ is a good alternative). Also, check to make sure your json formatting is correct. You can check your format [here] (http://www.jsoneditoronline.org/).
+Make sure you aren't using notepad to edit the files (Notepad++ on Windows or TextWrangler on Mac are good alternatives). Also, check to make sure your json formatting is correct. You can check your format [here] (http://www.jsoneditoronline.org/).
 
 #### Problems with receiving in UTC time or Notifications not sending because 'time_left has passed'.
 
