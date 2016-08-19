@@ -4,6 +4,24 @@ You can have as many or as few alarms as you want, of any combination of service
 
 ## Example Alarms Config
 
+The `alarm.json` below will activate Slack and post to the `#general` channel.
+
+```json
+"alarms":[
+
+		{
+			"active": "True",
+			"type":"slack",
+			"api_key":"YOUR_API_KEY",
+			"channel":"#general"
+		}
+	]
+```
+
+The `alarms.json` below will activate Slack and post two Slack channels, `#general` and any room that is named after a pokemon.
+
+It will *not* post to Telegram.
+
 ```json
 "alarms":[
 		{
