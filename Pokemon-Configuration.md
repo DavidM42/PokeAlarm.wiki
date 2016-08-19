@@ -8,7 +8,7 @@ To configure what Pokemon you would like to be notified of, you need to edit the
 
 `"Bulbasaur":"False"` will NEVER notify you of the pokemon Bulbasaur, if its distance is not greater then 1000 meters away. Anything will evaluate to false unless is an except True statement or a float number.
 
-Pokemon names should be allow in any supported language, regardless of set locale. However, the alert will ONLY specify pokemon in the selected locale. Mispelled pokemon names will NOT be counted.
+Pokemon names are permitted in any supported language, regardless of set locale. However, the alert will ONLY specify pokemon in the selected locale. Misspelled pokemon names will NOT be counted.
 
 ## Example Pokemon Config 
 ```json
