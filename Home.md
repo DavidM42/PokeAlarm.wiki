@@ -1,13 +1,13 @@
 #PokeAlarm
 
-The alarm is a third party extension of [PokemonGo-Map](https://github.com/PokemonGoMap/PokemonGo-Map) that allows you to received external notifications via the service of your choice.
+PokeAlarm is a third party extension of [PokemonGo-Map](https://github.com/PokemonGoMap/PokemonGo-Map) that allows you to received external notifications via the service of your choice.
 
 We currently support the following services:
-* Pushbullet
-* Slacker
-* Telegram. 
-* Twilio (SMS)
-* Twitter
+* [Pushbullet](https://github.com/kvangent/PokeAlarm/wiki/Pushbullet)
+* [Slack](https://github.com/kvangent/PokeAlarm/wiki/Slack)
+* [Telegram](https://github.com/kvangent/PokeAlarm/wiki/Telegram) 
+* [Twilio (SMS)](https://github.com/kvangent/PokeAlarm/wiki/Twilio-(SMS))
+* [Twitter](https://github.com/kvangent/PokeAlarm/wiki/Twitter)
 
 **Note:** Pushbullet support will likely be discontinued after August 1st because of the change of services to premium. 
 
