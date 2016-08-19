@@ -1,5 +1,7 @@
 ## Geofencing ##
 
+
+
 ### Introduction ###
 Geofencing will restrict PokeAlarm alerts to a defined geographical area.  The area is defined by a list of at least 2 sets of latitude and longitude coordinates.  You may provide as many coordinates as you'd like to define your area of interest, provided that these sets are in the order that defines your polygon.
 
@@ -21,11 +23,13 @@ This file defines the northwest, southwest, southeast and northeast corners of c
 
 file central-park-geofence.txt
 ```
-40.796933,-73.948529
-40.796933,-73.948529
-40.767997,-73.982736
-40.764023,-73.972865
+40.801206,-73.958520
+40.767827,-73.982835
+40.763798,-73.972808
+40.797343,-73.948385
 ```
+
+![](https://raw.githubusercontent.com/wiki/kvangent/PokeAlarm/geofence_central_park_640x640.png)
 
 To run PokeAlarm with geofencing enabled:
 `python runwebhook -gf central-park-geofence.txt`
