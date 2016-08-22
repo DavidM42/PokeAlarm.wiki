@@ -1,5 +1,6 @@
-**Warning:** Do to the recent changes requiring Pushbullet Pro for API usage, Pushbullet support may not be continued in the future.
-## Example Config
+## Pushbullet
+**Warning:** Do to the recent changes requiring Pushbullet Pro for API usage, Pushbullet support may not be supported in the future.
+### Basic Config
 ```json
 {
     "type":"pushbullet",
@@ -23,6 +24,8 @@
 | title          | Notification title  attached to the push          | `A wild <pkmn> has appeared!`                 |
 | url            | Link to be attached to the push                   | `<gmaps>`                                     |
 | body           | Message attched to the push                       | `Available until <24h_time> (<time_left>).`   |                                  
+
+
 
 For more information on text substitutions, please see the main configuration page.
 

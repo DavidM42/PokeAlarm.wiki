@@ -1,4 +1,6 @@
-## Example Config
+## Telegram
+
+### Basic Config
 
 ```json
 {

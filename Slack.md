@@ -1,4 +1,6 @@
-## Example Config
+## Slack
+
+### Basic Config
 
 ```json
 {
@@ -26,7 +28,11 @@
 | map            | Specify a json object to describe the map         | See map section for more details              |
 *Note: Nidorans will be `nidoranf` or `nidoranm`, Farfetch'd will be `farfetchd`, and Mr. Mime will be `mrmime`. Channels that do not exist (channels cannot be created by bots) will default to general instead.
 
-### Mini Map configuration
+
+
+If using the options `Map` parameter, each Slack message will display a static Google Maps image, with a pin marking the location of your notified Pokemon.
+### Map configuration
+
 ```json
 {
 	"active": "True",
@@ -41,6 +47,8 @@
 	}
 },
 ```
+
+  You may customize the map image with the available parameters below.  For a detailed overview, visit the [Google static maps](https://developers.google.com/maps/documentation/static-maps/intro) documentation page.
 
 | Parameters     | Description                                       | Default                                       |
 | -------------- |---------------------------------------------------|-----------------------------------------------|

@@ -1,4 +1,6 @@
-## Example Config
+## Twitter
+
+### Basic Config
 ```json
 {
 	"active": "False",
