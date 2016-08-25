@@ -1,0 +1,5 @@
+![alt tag](https://raw.githubusercontent.com/PokeAlarm/master/blynk_hardware_extras/docu/backside.JPG)
+![alt tag](https://raw.githubusercontent.com/PokeAlarm/master/blynk_hardware_extras/docu/frontside_wait.JPG)
+![alt tag](https://raw.githubusercontent.com/PokeAlarm/master/blynk_hardware_extras/docu/frontside_detected.JPG)
+![alt tag](https://raw.githubusercontent.com/PokeAlarm/master/PokeAlarm/blynk_hardware_extras/docu/notification.png)
+![alt tag](https://raw.githubusercontent.com/PokeAlarm/master/PokeAlarm/blynk_hardware_extras/docu/gmaps.png)
